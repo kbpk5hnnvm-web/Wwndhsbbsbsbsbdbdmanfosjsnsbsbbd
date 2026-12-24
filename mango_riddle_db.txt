@@ -25204,6 +25204,90 @@ Brainrot: Zebrino Pianino, Secret, cost 1.23B, income 7.25M/s, from OG Craft, no
 Brainrot: Zibra Zubra Zibralini, Mythic, cost 1.5M, income 6K/s, not obtainable now
 Brainrot: Zombie Bowl, Secret, cost 875M, income 4.5M/s, from Skull Lucky Block, not obtainable now
 Brainrot: Zombie Tralala, Secret, cost 100M, income 500K/s, from Halloween Event, released 2025-10-11 (update 20), not obtainable now
+Brainrot: Krampus, Secret, cost 450B, income 450M/s, from Christmas Fuse, released 2026-12-05 (update 78), obtainable [UNVERIFIED web 2026-12-23; cost from one wiki; best Secret, Christmas Fuse only]
+Brainrot: Tang Tang Krampulang, Secret, cost 3.8B, income 31.5M/s, from Christmas Fuse, released 2026-12-05 (update 78), obtainable [UNVERIFIED web 2026-12-23]
+Brainrot: X-Mas Spirit, Secret, cost n/a, income 76M/s, from Christmas Fuse, released 2026-12-05 (update 78), obtainable [UNVERIFIED web 2026-12-23; cost TBA on the wiki, 23B on one calculator]
+Brainrot: Jolly Moby, Secret, cost n/a, income 195M/s, from Christmas Fuse, released 2026-12-05 (update 78), obtainable [UNVERIFIED web 2026-12-23; income from one table]
+Brainrot: Nutcracker, Brainrot God, cost n/a, income 324.75K/s, from Christmas Fuse, released 2026-12-05 (update 78), obtainable [UNVERIFIED web 2026-12-23]
+Brainrot: Frognog, Brainrot God, cost n/a, income 292.5K/s, from Christmas Fuse, released 2026-12-05 (update 78), obtainable [UNVERIFIED web 2026-12-23; also called Frog Nogg (Giftsplosion quest)]
+Brainrot: Santa Corni, Brainrot God, cost n/a, income 207.5K/s, from Christmas Fuse, released 2026-12-05 (update 78), obtainable [UNVERIFIED web 2026-12-23]
+Brainrot: Torrtuginni Festivini, Secret, cost n/a, income 1.4M/s, from Christmas Fuse, released 2026-12-05 (update 78), obtainable [UNVERIFIED web 2026-12-23; DISPUTED: one source says Brainrot God 500K/s, two say Secret 1.4M/s]
+Brainrot: Piggino Dolcino, Brainrot God, cost n/a, income 323K/s, from Star Lucky Block, released 2026-12-12 (update 79), obtainable [UNVERIFIED web 2026-12-23; drop chance 32.4%]
+Brainrot: Agarrini la Coalini, Secret, cost n/a, income 1.8M/s, from Star Lucky Block, released 2026-12-12 (update 79), obtainable [UNVERIFIED web 2026-12-23; drop chance 30%]
+Brainrot: Tris di Dolcini, Secret, cost n/a, income 5.2M/s, from Star Lucky Block, released 2026-12-12 (update 79), obtainable [UNVERIFIED web 2026-12-23; drop chance 21%]
+Brainrot: Dino Gingerino, Secret, cost 1.7B, income 12M/s, from Star Lucky Block, released 2026-12-12 (update 79), obtainable [UNVERIFIED web 2026-12-23; drop chance 10%]
+Brainrot: Elf-in-the-Box, Secret, cost 2.8B, income 24M/s, from Star Lucky Block, released 2026-12-12 (update 79), obtainable [UNVERIFIED web 2026-12-23; drop chance 5.25%, cost from one table]
+Brainrot: Globatron, Secret, cost 9B, income 47M/s, from Star Lucky Block, released 2026-12-12 (update 79), obtainable [UNVERIFIED web 2026-12-23; drop chance 1%]
+Brainrot: Rudo Frigo, Secret, cost 48.5B, income 120M/s, from Star Lucky Block, released 2026-12-12 (update 79), obtainable [UNVERIFIED web 2026-12-23; drop chance 0.25%, cost from one table]
+Brainrot: Dragon Frostini, Secret, cost n/a, income 400M/s, from Star Lucky Block, released 2026-12-12 (update 79), obtainable [UNVERIFIED web 2026-12-23; drop chance 0.1%, supply cap disputed (25 / 500 / 750)]
+Brainrot: Festivora, Secret, cost 215B, income 215M/s, from Lucky Catch Event, released 2026-12-19 (update 80), obtainable [UNVERIFIED web 2026-12-23; cost from the fandom log, unconfirmed]
+Brainrot: Jolletti Tualetti, Secret, cost n/a, income 127.5M/s, from Christmas Part 3, released 2026-12-19 (update 80), obtainable [UNVERIFIED web 2026-12-23]
+Brainrot: Renito Cabinito, Secret, cost n/a, income 52.5M/s, from Lucky Catch Event, released 2026-12-19 (update 80), obtainable [UNVERIFIED web 2026-12-23]
+Brainrot: Santa Jockey, Secret, cost n/a, income 17.25M/s, from Lucky Catch Event, released 2026-12-19 (update 80), obtainable [UNVERIFIED web 2026-12-23; the wiki log prints a garbled name]
+Brainrot: Rock and Kevin, Secret, cost n/a, income 3.6M/s, from Christmas Part 3, released 2026-12-19 (update 80), obtainable [UNVERIFIED web 2026-12-23; event exclusive, Jumanji takeover]
+Brainrot: Snowfanto Elefanto, Secret, cost n/a, income 3.2M/s, from Christmas Part 3, released 2026-12-19 (update 80), obtainable [UNVERIFIED web 2026-12-23; event exclusive]
+Brainrot: Jack and Karen, Secret, cost n/a, income 2.4M/s, from Christmas Part 3, released 2026-12-19 (update 80), obtainable [UNVERIFIED web 2026-12-23; Jumanji takeover]
+Update 78 released 2026-12-05 (Christmas Fuse replaces the Bros Machine; 4 brainrots per fuse; 16 outcomes, 9 new; Krampus is the best Secret at 450M/s) [UNVERIFIED web 2026-12-23]
+Update 79 released 2026-12-12 (Star Lucky Block, price 500M; Dragon Frostini 0.1%, Rudo Frigo 0.25%, Globatron 1%) [UNVERIFIED web 2026-12-23]
+Update 80 released 2026-12-19 (Christmas Part 3, runs to Christmas Day 25 Dec; Wish Token; Jumanji Admin Abuse takeover with The Rock and Jack Black brainrots) [UNVERIFIED web 2026-12-23]
+Admin Abuse: Saturday 3 PM ET with the weekly update; Taco Tuesday 6 PM ET every Tuesday (Fat Sammy, bring 10 Taco-trait brainrots to the Collect Zone; spawns Tipi Topi Taco, Nooo My Hotspot, Bombardini Tortinii or Capi Taco on the Red Carpet) [web 2026-12-23]
+Taco Tuesday brainrots (cross-checked with the snapshot): Tipi Topi Taco BG 20M 75K/s, Bombardini Tortinii BG 50M 225K/s, Capi Taco BG 31M 155K/s, Nooo My Hotspot Secret 500M 1.5M/s
+Haunted Fuse: best brainrot PHOENIX (Secret 425M/s), worst TARTARAGNO (Common 13/s), by income per second; the database snapshot lists 18 brainrots from it
+Ranking, Admin Abuse (best to worst by income per second): 4th Bros 3.75M/s > Mi Gatito 3.25M/s > GOAT 950K/s > Boatito Auratito 525K/s > La Cucaracha 475K/s > Chachechi 400K/s > Dul Dul Dul 375K/s > Sammyni Spyderini 330K/s > Karkerkar Kurkur 325K/s > Brasilini Berimbini 285K/s > Urubini Flamenguini 150K/s > Unclito Samito 75K/s > Espresso Signora 70K/s > Matteo 50K/s > Gattatino Nyanino 35K/s
+Ranking, Advent Calendar (best to worst by income per second): 25 2.5M/s > Bunnyman 1.5M/s > Please my Present 1.3M/s
+Ranking, Backrooms Event (best to worst by income per second): Rubrikiko 70M/s > Abyssaloco 33.33M/s > Flipa Sandala 6M/s > Glaciator 2.3M/s > Robo Grafito 317.5K/s > Lumaca Malefica 265K/s
+Ranking, Bee Block (best to worst by income per second): Orchidox 215M/s > Pop Pop Petalini 62.5M/s > Motorino Bumbino 16.5M/s > Syrup Samurai 6.7M/s > Rosatops Triceratino 3.1M/s > Honey Honey Narwhal 950K/s > Beavo Potto 315K/s
+Ranking, Bee Merchant (best to worst by income per second): Bumbatron 172.5M/s > S'more Serat 85M/s > Queen Bee 65M/s > Honey Honey Bear 32M/s > Conetto Morsetto 10M/s
+Ranking, Brainrot Trader (best to worst by income per second): Fragrama and Chocrama 100M/s > Los Spaghettis 70M/s > Los Puggies 40M/s > Orcaledon 40M/s > Los Planitos 18.5M/s > Swag Soda 13M/s > Pirulitoita Bicicleteira 2.5M/s > Cuadramat and Pakrahmatmamat 1.4M/s > Belula Beluga 290K/s > Noo La Polizia 280K/s > Money Money Man 65K/s > Centrucci Nuclucci 15.5K/s > Stoppo Luminino 8K/s > Clickerino Crabo 1K/s > Doi Doi Do 260/s > Mangolini Parrocini 235/s > Cupcake Koala 60/s
+Ranking, Bros Machine (best to worst by income per second): Scary Bros 230M/s > Cabin Bros 205M/s > Sammyni Bros 177.5M/s > Machine Bros 145M/s > Ball Bros 125M/s > Scorpi Bros 110M/s > Tic Bros 94M/s > Nacho Bros 82.5M/s > Tang Bros 64M/s > Spinny Bros 61.5M/s > Noobini Bros 11M/s > Timmy Bros 7.25M/s
+Ranking, Cave Ritual (best to worst by income per second): Guest 666 66.67M/s > John Doe 7.5M/s > 1x1x1x1 1.11M/s
+Ranking, Christmas Event (best to worst by income per second): Donkeyturbo Express 7.5M/s > Noo my Present 6M/s > Naughty Naughty 3M/s > List List List Sahur 2M/s > Santteo 800K/s > Reindeer Tralala 600K/s > Cocoa Assassino 291K/s
+Ranking, Christmas Fuse (best to worst by income per second): Krampus 450M/s > Jolly Moby 195M/s > X-Mas Spirit 76M/s > Tang Tang Krampulang 31.5M/s > Torrtuginni Festivini 1.4M/s > Nutcracker 324.75K/s > Frognog 292.5K/s > Santa Corni 207.5K/s
+Ranking, Christmas Part 3 (best to worst by income per second): Jolletti Tualetti 127.5M/s > Rock and Kevin 3.6M/s > Snowfanto Elefanto 3.2M/s > Jack and Karen 2.4M/s
+Ranking, Cupid's Machine (best to worst by income per second): Love Love Bear 225M/s > Lovin Rose 32.5M/s > Cupid Cupid Sahur 3.1M/s
+Ranking, Cyber Craft (best to worst by income per second): Digi Narwhal 200M/s > Kalika Bros 190M/s > Duggy Bros 90M/s > Los Chillis 75M/s > Los Hackers 75M/s > Pretzo Robo 52.5M/s > Money Money Bros 47M/s > Orbi Mochi 46M/s > Gym Bros 42.5M/s > Camera Ramena 17M/s > Futbolini Skatini 11M/s > Buho de Volto 2.75M/s > Trenotubo Axolotrico 9000 255K/s > Squalanana 250K/s > Orcalita Orcala 240K/s > Bee Loco 13.5K/s > Los Noobinis 12.5K/s > Electro Quacko 1.85K/s > Bandito Axolito 1.23K/s
+Ranking, DLC Code (best to worst by income per second): Arca Bros 250M/s > Arcadragon 215M/s > Pancake and Syrup 125M/s > Boppin Bunny 80M/s > Cobra Gelato 77.5M/s > Festive 67 67M/s > Rico Dinero 42.5M/s > Globa Steppa 27.5M/s > Slushi Huski 322.5K/s > Tenini Ballini 320K/s > Lazy Ducky 255K/s > Pineaplino 200K/s
+Ranking, DLC Codes (best to worst by income per second): Polaroidini 300M/s > Kitsune 240M/s > Papafrito 105M/s > Grabatron 62.5M/s > Puffin Muffin 324.5K/s
+Ranking, Dig Event (best to worst by income per second): Spooketti Tualetti 107.5M/s > Spooky Spooky Sahur 62.5M/s > Pum Pum Pum 31M/s > Fang Fang Draculang 24.5M/s > Money Money Cat 14.5M/s > Skooter Skelly 2.6M/s > Skul Skuli Skuli 300K/s
+Ranking, Divine Fuse (best to worst by income per second): Griffin 400M/s > Bunny and Eggy 170M/s > Los Cupids 30M/s > Cigno Fulgoro 20M/s > Serafinna Medusella 5.5M/s > Paradiso Axolottino 900K/s > Dumborino Miracello 315K/s > Astrolero Cervalero 280K/s > Divino Platypio 160K/s > Berenjello Angello 18K/s > Harpuccino 14K/s > Seraphino Gruyero 1.9K/s > Buho del Cielo 1.35K/s > Gato Celesto 250/s > Pengolino Nuvoletto 72/s > Holy Arepa 14/s
+Ranking, Dul Dul Ritual (best to worst by income per second): Noo my Examen 32.5M/s > Yess my Examen 575K/s
+Ranking, Easter Event (best to worst by income per second): Noo my Eggs 7M/s > Bunny Bunny Bunny Sahur 2.25M/s > Buntteo 850K/s
+Ranking, Eid Event (best to worst by income per second): Foxini Lanternini 115M/s > Eid Eid Eid Sahur 3.5M/s
+Ranking, Extinct Event (best to worst by income per second): La Extinct Grande 23.5M/s > Extinct Matteo 625K/s > Extinct Tralalero 450K/s > Extinct Ballerina 125K/s
+Ranking, First Craft Machine (best to worst by income per second): Signore Carapace 275M/s > Elefanto Frigo 185M/s > Antonio 150M/s > Tirilikalika Tirilikalako 82.5M/s > Gorillo Subwoofero 68M/s > Dug dug dug 35M/s > Fragola La La La 32.5M/s > Los Tacoritas 32M/s > Los Primos 31M/s > Tralaledon 27.5M/s > Los Bros 24M/s > Celularcini Viciosini 22.5M/s > Las Sis 17.5M/s > La Sahur Combinasion 2M/s > Karker Sahur 725K/s > La Karkerkar Combinasion 600K/s > Trenostruzzo Turbo 4000 335K/s > Piccionetta Macchina 270K/s > Las Capuchinas 185K/s > Rhino Helicopterino 11K/s > Brutto Gialutto 3K/s > Sigma Girl 1.8K/s > Caramello Filtrello 1.05K/s > Malame Amarele 140/s
+Ranking, First Fuse Machine (best to worst by income per second): La Supreme Combinasion 200M/s > Los Hotspotsitos 20M/s > Los Sweethearts 16.5M/s > Los Combinasionas 15M/s > Agarrini la Palini 425K/s > Los Orcalitos 235K/s > Brr es Teh Patipum 225K/s > Los Tungtungtungcitos 210K/s > Tukanno Bananno 100K/s > Ganganzelli Trulala 9K/s > Tob Tobi Tobi 8.5K/s > Avocadorilla 7K/s > Cocosini Mama 1.2K/s
+Ranking, Fishing Event (best to worst by income per second): Fishino Clownino 120M/s > Granchiello Spiritell 260K/s > Puffaball 1.5K/s
+Ranking, Halloween Event (best to worst by income per second): Pot Pumpkin 3M/s > La Vacca Jacko Linterino 850K/s > Frankentteo 700K/s > Zombie Tralala 500K/s > Skull Skull Skull 290K/s > Vampira Cappucina 125K/s
+Ranking, Haunted Fuse (best to worst by income per second): Phoenix 425M/s > Plant Bros 350M/s > Medusini and Demonini 180M/s > Sammyni Spookyni 97.5M/s > Oni Oni Panda 27M/s > Fangaro Lupino 7.25M/s > Los Treaters 1.2M/s > Mortaruga 324K/s > Mummelo Bandello 285K/s > Vampi Ribbitini 185K/s > Frostino Vampiro 17.5K/s > Magi Ribbitini 11.5K/s > Buho de Fuego 1.85K/s > Quackula 1.27K/s > Mummio Rappitto 325/s > Penguino Pumpkino 235/s > Pinealotto Fruttarino 75/s > Tartaragno 13/s
+Ranking, Headless Merchant (best to worst by income per second): Puppetmaster 177.5M/s > Scorpi Inferni 85M/s > Jacko Jakat 41M/s > Spooky Kart 13M/s
+Ranking, Indonesia Event (best to worst by income per second): Krupuk Pagi Pagi 290K/s > Bambu Bambu Sahur 275K/s
+Ranking, Job Ritual (best to worst by income per second): Noo my Resume 32.5M/s > Yess my Resume 2.1M/s
+Ranking, Jump for Eggs LTM (best to worst by income per second): Draculino 250M/s > Lionello Casarello 120M/s > Lavamanta 82.5M/s > Ranito Pepito 27M/s > Qamar Camelamp 21M/s > Marino Submarino 3.6M/s > Rockarino Rockara 3M/s > Rexino Ramino 2.6M/s > Pin Pin Pengu 2.3M/s > Capibaro Celestino 1.75M/s > Ski Ski Skunki 1.6M/s
+Ranking, Limited Quantity Craft (best to worst by income per second): Capitano Americano 72.5M/s > La Summer Grande 60M/s > Caylusaurus 55M/s > La Easter Grande 55M/s > Steakini Fattini 55M/s > La Anniversary Grande 50M/s > Nacho Spyder 50M/s > Tosto Dino 41M/s > La Lucky Grande 40M/s > La Romantic Grande 40M/s > Swaggy Bros 40M/s > La Taco Combinasion 35M/s > Bufalino Boomberino 32M/s > W or L 30M/s > Chillin Chili 25M/s > Chipso and Queso 25M/s > La Spooky Grande 24.5M/s > Tacorillo Crocodillo 12.5M/s > Quesadillo Vampiro 3.5M/s > Perrito Burrito 1M/s
+Ranking, Los Traders (best to worst by income per second): Moby Bros 225M/s > Los Secret Combinasionas 150M/s > Los Admins 95M/s > Rubiko and Kubiko 72.5M/s > Examen Bros 70M/s > Los Tictacs 60M/s > Los Tangcitos 42.5M/s > Los Cornis 3.1M/s > Los Sigmas 2.3M/s
+Ranking, Lucky Catch Event (best to worst by income per second): Festivora 215M/s > Renito Cabinito 52.5M/s > Santa Jockey 17.25M/s
+Ranking, New Year's Event (best to worst by income per second): Tuff Toucan 26M/s > Bunito Bunito Spinito 3M/s > Rocco Disco 650K/s > Tootini Shrimpini 260K/s
+Ranking, OG Craft (best to worst by income per second): Los Dragons 425M/s > Cola Cat 185M/s > Gold and Diamond 85M/s > La Craft Machine 75M/s > Panda Popanda 67M/s > Chicli Chicla 47.5M/s > Deputy Leopard 18M/s > Zebrino Pianino 7.25M/s > Pelican Pachetto 1.75M/s > Hippo Jacuzzo 282.5K/s > Koala Parabala 200K/s
+Ranking, OG Fuse (best to worst by income per second): Hydra Dragon Cannelloni 300M/s > Ketupat Bros 145M/s > Popcuru and Fizzuru 115M/s > Spinny Hammy 17M/s > Bacuru and Egguru 13.5M/s > Chill Puppy 4M/s > Los Trios 700K/s > Dolphini Jetskini 294.5K/s > Boba Panda 270K/s > Fizzy Soda 17.25K/s > Spongini Quackini 13K/s
+Ranking, Pole Game (best to worst by income per second): Rang Ring Bus 6M/s > Pakrahmatmatina 225K/s
+Ranking, RNG Machine (best to worst by income per second): La Breakfast Combinasion 165M/s > La Fuse Machine 95M/s > Yetimatic 87.5M/s > Candini Fluffini 72.5M/s > Scorpino Coasterino 47.5M/s > Puffino Builderino 31M/s > Peschito Machito 19M/s > Gattino Hydrantino 14.5M/s > Pogo Pogo Penguin 12.5M/s > Gelatina Volatina 2.4M/s > Quackalena 265K/s > Tic Tic Ribbit 18.75K/s
+Ranking, SAB's Anniversary Event (best to worst by income per second): Jelly Moby 175M/s > Sammyni Cakini 110M/s > Flancito 3.75M/s
+Ranking, Sammy's Code (best to worst by income per second): Frullato Framingo 20M/s > Rocketini Frostini 3M/s
+Ranking, Santa's Fuse (best to worst by income per second): Dragon Gingerini 350M/s > Cooki and Milki 140M/s > Los Candies 18M/s > Chicleteira Noelteira 15M/s > Ho Ho Ho Sahur 3.25M/s > La Vacca Prese Presente 600K/s > Ginger Cisterna 293.5K/s > Buho de Noelo 267.5K/s > Ginger Globo 257.5K/s > Yeti Claus 257.5K/s > Tree Tree Tree Sahur 17K/s > Jingle Jingle Sahur 12.25K/s > Sealo Regalo 1.82K/s > Chocco Bunny 1.4K/s > Penguin Tree 270/s > Frogo Elfo 67/s > Noobini Santanini 11/s
+Ranking, Santa's Market (best to worst by income per second): Ginger Gerat 75M/s > Jolly Jolly Sahur 45M/s > Money Money Reindeer 25M/s > Los Jolly Combinasionas 20M/s
+Ranking, Skeleton Event (best to worst by income per second): Skelly and Coffy 155M/s > Chicken Zombie 5.5M/s > Co Co Co Sahur 1.75M/s
+Ranking, Skull Lucky Block (best to worst by income per second): Dragon Skeletonini 325M/s > Flying Dutchman 92.5M/s > Boo Boo Rocket 37.5M/s > Bat-in-the-Box 22.5M/s > Bananito Skelito 8.5M/s > Zombie Bowl 4.5M/s > Grim Cheese 1.6M/s > Candi Corni 321K/s
+Ranking, Soccer Board (best to worst by income per second): Esok Goala 32.5M/s > Var Var Var 5.5M/s > Ref Ref Ref Sahur 2.75M/s > Hippo Golazo 1.25M/s
+Ranking, Spain Event (best to worst by income per second): Chicleteira Champeona 19M/s > Toro Españolo 2.25M/s
+Ranking, Star Lucky Block (best to worst by income per second): Dragon Frostini 400M/s > Rudo Frigo 120M/s > Globatron 47M/s > Elf-in-the-Box 24M/s > Dino Gingerino 12M/s > Tris di Dolcini 5.2M/s > Agarrini la Coalini 1.8M/s > Piggino Dolcino 323K/s
+Ranking, Summer Fuse (best to worst by income per second): Dragon Aquanini 375M/s > Venuspino 175M/s > Coco and Mango 33.5M/s > Los Fruits 23M/s > Capitano Gullini 22M/s > Ombrello Topolino 6.5M/s > Bombardiro Vaccariro 1M/s > Flippo Marino 316K/s > Lemonita Splashita 280K/s > Sundrilla Sundae 180K/s > Bucketoro 18.25K/s > Cocoteddy 15K/s > Pi Pi Watermelon 1.3K/s > Penguino Cocosino 300/s > Ti Ti Ti Sahur 225/s > Pipi Avocado 70/s > Pipi Corni 14/s
+Ranking, Summer Hour (best to worst by income per second): Chicleteira Surfeiteira 16M/s > Aquarino 4.25M/s > Gelato Lumacho 1.4M/s
+Ranking, Taco Event (best to worst by income per second): Tacorita Bicicleta 16.5M/s > Nooo My Hotspot 1.5M/s > Bombardini Tortinii 225K/s > Capi Taco 155K/s > Tipi Topi Taco 75K/s
+Ranking, Taco Merchant (best to worst by income per second): Sammyni Truckini 87.5M/s > Nachorilla 47.5M/s > Tacoturbo Tacorito 26M/s > Burrito Bat 7M/s
+Ranking, The Piñata (best to worst by income per second): Los Mariachis 30M/s > Mariachi Corazoni 12.5M/s > Corn Corn Corn Sahur 250K/s
+Ranking, The Red Carpet (best to worst by income per second): Strawberry Elephant 750M/s > Meowl 600M/s > John Pork 500M/s > Skibidi Toilet 450M/s > Dragon Cannelloni 250M/s > Hydra Serpent 220M/s > Cerberus 175M/s > Capitano Moby 160M/s > Cash or Card 100M/s > Cangurato Gelato 77.5M/s > Ventoliero Pavonero 65M/s > Garama and Madundung 50M/s > Lavadorito Spinito 45M/s > Ketchuru and Musturu 42.5M/s > Tictac Sahur 37.5M/s > Ketupat Kepat 35M/s > Tang Tang Keletang 33.5M/s > Noodle Noodle Poodle 27.5M/s > Balloon Baboon 23.5M/s > Money Money Puggy 21M/s > DJ Panda 17.5M/s > Nuclearo Dinossauro 15M/s > Bananito 15M/s > La Grande Combinasion 10M/s > Sir Mangus 7.5M/s > Gub 5M/s > Chicleteirina Bicicleteirina 4M/s > Chicleteira Bicicleteira 3.5M/s > Bling Luming 2.6M/s > To to to Sahur 2.25M/s > Berryno 1.5M/s > Graipuss Medussi 1M/s > Fishboard 825K/s > Job Job Job Sahur 700K/s > Las Tralaleritas 650K/s > Los Tralaleritos 500K/s > Appelini 300K/s > Aquanaut 245K/s > Cacasito Satalito 240K/s > Tractoro Dinosauro 230K/s > Piccione Macchina 225K/s > Pakrahmatmamat 215K/s > Ballerino Lololo 200K/s > Trippi Troppi Troppa Trippa 175K/s > Trenostruzzo Turbo 3000 150K/s > Tralalita Tralala 100K/s > Tralalero Tralala 50K/s > Girafa Celestre 20K/s > Cocofanto Elefanto 19K/s > Toiletto Focaccino 16K/s > Cachorrito Melonito 13K/s > Tracoducotulu Delapeladustuz 12K/s > Te Te Te Sahur 9.5K/s > Lerulerulerule 8.75K/s > Gorillo Watermelondrillo 8K/s > Cavallo Virtuoso 7.5K/s > Bombombini Gusini 5K/s > Bombardiro Crocodilo 2.5K/s > Orangutini Ananassini 2.1K/s > Frigo Camelo 2K/s > Sigma Boy 1.35K/s > Pandaccini Bananini 1.25K/s > Strawberrelli Flamingelli 1.15K/s > Pipi Potato 1.1K/s > Blueberrinni Octopusini 1K/s > Quivioli Ameleonni 900/s > Glorbo Fruttodrillo 750/s > Lionel Cactuseli 650/s > Chef Crabracadabra 600/s > Ballerina Cappuccina 500/s > Chimpanzini Bananini 300/s > Wombo Rollo 275/s > Salamino Penguino 250/s > Avocadini Guffo 225/s > Burbaloni Loliloli 200/s > Brri Brri Bicus Dicus Bombicus 175/s > Perochello Lemonchello 160/s > Bananita Dolphinita 150/s > Bambini Crostini 135/s > Trulimero Trulicina 125/s > Avocadini Antilopini 115/s > Brr Brr Patapim 100/s > Cappuccino Assassino 75/s > Tric Trac Baraboom 65/s > Cacto Hipopotamo 50/s > Boneca Ambalabu 40/s > Bandito Bobritto 35/s > Gangster Footera 30/s > Trippi Troppi 15/s > Pipi Kiwi 13/s > Svinina Bombardino 10/s > Talpa Di Fero 9/s > Fluriflura 7/s > Tim Cheese 5/s > Lirilì Larilà 3/s > Noobini Pizzanini 1/s
+Ranking, Trick Or Treat (best to worst by income per second): Scarino Crowino 135M/s > Noo my Candy 5M/s
+Ranking, Witch's Fuse (best to worst by income per second): Headless Horseman 600M/s > Spooky and Pumpky 80M/s > Eviledon 31.5M/s > Mieteteira Bicicleteira 20M/s > Los Mobilis 8.5M/s > Vulturino Skeletono 500K/s > Tentacolo Tecnico 292.5K/s > Frio Ninja 265K/s > Snailenzo 250K/s > Jacko Jack Jack 150K/s > Jacko Spaventosa 16.25K/s > Frogato Pirato 240/s
 Archived brainrot: Eggdin Egg Egg Dun Egg, Easter, cost 72.5M
 Archived brainrot: Bunny Tralala Egg, Easter, cost 47M
 Archived brainrot: Easter Easter Easter Sahur Egg, Easter, cost 300M
@@ -45709,6 +45793,470 @@ zombietralalaincome	500K
 zombietralalamoneypersecond	500K
 zombietralalaobtainmentsource	Halloween Event
 zombietralalaprice	100M
+howdoyouobtainkrampus	Christmas Fuse
+howmuchdoeskrampusgeneratepersecond	450M
+howmuchdoeskrampusmakepersecond	450M
+howmuchmoneydoeskrampusmake	450M
+krampusgeneration	450M
+krampusincome	450M
+krampusmoneypersecond	450M
+krampusobtainmentsource	Christmas Fuse
+rarityofkrampus	Secret
+raritykrampus	Secret
+tellmetherarityofkrampus	Secret
+whatisthebaseincomeofkrampus	450M
+whatistheincomeofkrampus	450M
+whatistherarityofkrampus	Secret
+whatisthesourceofkrampus	Christmas Fuse
+whatrarityiskrampus	Secret
+wherecanigetkrampus	Christmas Fuse
+wheredoyougetkrampus	Christmas Fuse
+whereiskrampusobtainedfrom	Christmas Fuse
+whichrarityiskrampus	Secret
+costoftangtangkrampulang	3.8B
+howdoyouobtaintangtangkrampulang	Christmas Fuse
+howmuchdoestangtangkrampulangcost	3.8B
+howmuchdoestangtangkrampulanggeneratepersecond	31.5M
+howmuchdoestangtangkrampulangmakepersecond	31.5M
+howmuchistangtangkrampulang	3.8B
+howmuchmoneydoestangtangkrampulangmake	31.5M
+tangtangkrampulangcost	3.8B
+tangtangkrampulanggeneration	31.5M
+tangtangkrampulangincome	31.5M
+tangtangkrampulangmoneypersecond	31.5M
+tangtangkrampulangobtainmentsource	Christmas Fuse
+tangtangkrampulangprice	3.8B
+priceoftangtangkrampulang	3.8B
+rarityoftangtangkrampulang	Secret
+raritytangtangkrampulang	Secret
+tellmetherarityoftangtangkrampulang	Secret
+whatisthebaseincomeoftangtangkrampulang	31.5M
+whatisthecostoftangtangkrampulang	3.8B
+whatistheincomeoftangtangkrampulang	31.5M
+whatisthepriceoftangtangkrampulang	3.8B
+whatistherarityoftangtangkrampulang	Secret
+whatisthesourceoftangtangkrampulang	Christmas Fuse
+whatrarityistangtangkrampulang	Secret
+wherecanigettangtangkrampulang	Christmas Fuse
+wheredoyougettangtangkrampulang	Christmas Fuse
+whereistangtangkrampulangobtainedfrom	Christmas Fuse
+whichrarityistangtangkrampulang	Secret
+howdoyouobtainxmasspirit	Christmas Fuse
+howmuchdoesxmasspiritgeneratepersecond	76M
+howmuchdoesxmasspiritmakepersecond	76M
+howmuchmoneydoesxmasspiritmake	76M
+xmasspiritgeneration	76M
+xmasspiritincome	76M
+xmasspiritmoneypersecond	76M
+xmasspiritobtainmentsource	Christmas Fuse
+rarityofxmasspirit	Secret
+rarityxmasspirit	Secret
+tellmetherarityofxmasspirit	Secret
+whatisthebaseincomeofxmasspirit	76M
+whatistheincomeofxmasspirit	76M
+whatistherarityofxmasspirit	Secret
+whatisthesourceofxmasspirit	Christmas Fuse
+whatrarityisxmasspirit	Secret
+wherecanigetxmasspirit	Christmas Fuse
+wheredoyougetxmasspirit	Christmas Fuse
+whereisxmasspiritobtainedfrom	Christmas Fuse
+whichrarityisxmasspirit	Secret
+howdoyouobtainjollymoby	Christmas Fuse
+howmuchdoesjollymobygeneratepersecond	195M
+howmuchdoesjollymobymakepersecond	195M
+howmuchmoneydoesjollymobymake	195M
+jollymobygeneration	195M
+jollymobyincome	195M
+jollymobymoneypersecond	195M
+jollymobyobtainmentsource	Christmas Fuse
+rarityofjollymoby	Secret
+rarityjollymoby	Secret
+tellmetherarityofjollymoby	Secret
+whatisthebaseincomeofjollymoby	195M
+whatistheincomeofjollymoby	195M
+whatistherarityofjollymoby	Secret
+whatisthesourceofjollymoby	Christmas Fuse
+whatrarityisjollymoby	Secret
+wherecanigetjollymoby	Christmas Fuse
+wheredoyougetjollymoby	Christmas Fuse
+whereisjollymobyobtainedfrom	Christmas Fuse
+whichrarityisjollymoby	Secret
+howdoyouobtainnutcracker	Christmas Fuse
+howmuchdoesnutcrackergeneratepersecond	324.75K
+howmuchdoesnutcrackermakepersecond	324.75K
+howmuchmoneydoesnutcrackermake	324.75K
+nutcrackergeneration	324.75K
+nutcrackerincome	324.75K
+nutcrackermoneypersecond	324.75K
+nutcrackerobtainmentsource	Christmas Fuse
+rarityofnutcracker	Brainrot God
+raritynutcracker	Brainrot God
+tellmetherarityofnutcracker	Brainrot God
+whatisthebaseincomeofnutcracker	324.75K
+whatistheincomeofnutcracker	324.75K
+whatistherarityofnutcracker	Brainrot God
+whatisthesourceofnutcracker	Christmas Fuse
+whatrarityisnutcracker	Brainrot God
+wherecanigetnutcracker	Christmas Fuse
+wheredoyougetnutcracker	Christmas Fuse
+whereisnutcrackerobtainedfrom	Christmas Fuse
+whichrarityisnutcracker	Brainrot God
+howdoyouobtainfrognog	Christmas Fuse
+howmuchdoesfrognoggeneratepersecond	292.5K
+howmuchdoesfrognogmakepersecond	292.5K
+howmuchmoneydoesfrognogmake	292.5K
+frognoggeneration	292.5K
+frognogincome	292.5K
+frognogmoneypersecond	292.5K
+frognogobtainmentsource	Christmas Fuse
+rarityoffrognog	Brainrot God
+rarityfrognog	Brainrot God
+tellmetherarityoffrognog	Brainrot God
+whatisthebaseincomeoffrognog	292.5K
+whatistheincomeoffrognog	292.5K
+whatistherarityoffrognog	Brainrot God
+whatisthesourceoffrognog	Christmas Fuse
+whatrarityisfrognog	Brainrot God
+wherecanigetfrognog	Christmas Fuse
+wheredoyougetfrognog	Christmas Fuse
+whereisfrognogobtainedfrom	Christmas Fuse
+whichrarityisfrognog	Brainrot God
+howdoyouobtainsantacorni	Christmas Fuse
+howmuchdoessantacornigeneratepersecond	207.5K
+howmuchdoessantacornimakepersecond	207.5K
+howmuchmoneydoessantacornimake	207.5K
+santacornigeneration	207.5K
+santacorniincome	207.5K
+santacornimoneypersecond	207.5K
+santacorniobtainmentsource	Christmas Fuse
+rarityofsantacorni	Brainrot God
+raritysantacorni	Brainrot God
+tellmetherarityofsantacorni	Brainrot God
+whatisthebaseincomeofsantacorni	207.5K
+whatistheincomeofsantacorni	207.5K
+whatistherarityofsantacorni	Brainrot God
+whatisthesourceofsantacorni	Christmas Fuse
+whatrarityissantacorni	Brainrot God
+wherecanigetsantacorni	Christmas Fuse
+wheredoyougetsantacorni	Christmas Fuse
+whereissantacorniobtainedfrom	Christmas Fuse
+whichrarityissantacorni	Brainrot God
+howdoyouobtainpigginodolcino	Star Lucky Block
+howmuchdoespigginodolcinogeneratepersecond	323K
+howmuchdoespigginodolcinomakepersecond	323K
+howmuchmoneydoespigginodolcinomake	323K
+pigginodolcinogeneration	323K
+pigginodolcinoincome	323K
+pigginodolcinomoneypersecond	323K
+pigginodolcinoobtainmentsource	Star Lucky Block
+rarityofpigginodolcino	Brainrot God
+raritypigginodolcino	Brainrot God
+tellmetherarityofpigginodolcino	Brainrot God
+whatisthebaseincomeofpigginodolcino	323K
+whatistheincomeofpigginodolcino	323K
+whatistherarityofpigginodolcino	Brainrot God
+whatisthesourceofpigginodolcino	Star Lucky Block
+whatrarityispigginodolcino	Brainrot God
+wherecanigetpigginodolcino	Star Lucky Block
+wheredoyougetpigginodolcino	Star Lucky Block
+whereispigginodolcinoobtainedfrom	Star Lucky Block
+whichrarityispigginodolcino	Brainrot God
+howdoyouobtainagarrinilacoalini	Star Lucky Block
+howmuchdoesagarrinilacoalinigeneratepersecond	1.8M
+howmuchdoesagarrinilacoalinimakepersecond	1.8M
+howmuchmoneydoesagarrinilacoalinimake	1.8M
+agarrinilacoalinigeneration	1.8M
+agarrinilacoaliniincome	1.8M
+agarrinilacoalinimoneypersecond	1.8M
+agarrinilacoaliniobtainmentsource	Star Lucky Block
+rarityofagarrinilacoalini	Secret
+rarityagarrinilacoalini	Secret
+tellmetherarityofagarrinilacoalini	Secret
+whatisthebaseincomeofagarrinilacoalini	1.8M
+whatistheincomeofagarrinilacoalini	1.8M
+whatistherarityofagarrinilacoalini	Secret
+whatisthesourceofagarrinilacoalini	Star Lucky Block
+whatrarityisagarrinilacoalini	Secret
+wherecanigetagarrinilacoalini	Star Lucky Block
+wheredoyougetagarrinilacoalini	Star Lucky Block
+whereisagarrinilacoaliniobtainedfrom	Star Lucky Block
+whichrarityisagarrinilacoalini	Secret
+howdoyouobtaintrisdidolcini	Star Lucky Block
+howmuchdoestrisdidolcinigeneratepersecond	5.2M
+howmuchdoestrisdidolcinimakepersecond	5.2M
+howmuchmoneydoestrisdidolcinimake	5.2M
+trisdidolcinigeneration	5.2M
+trisdidolciniincome	5.2M
+trisdidolcinimoneypersecond	5.2M
+trisdidolciniobtainmentsource	Star Lucky Block
+rarityoftrisdidolcini	Secret
+raritytrisdidolcini	Secret
+tellmetherarityoftrisdidolcini	Secret
+whatisthebaseincomeoftrisdidolcini	5.2M
+whatistheincomeoftrisdidolcini	5.2M
+whatistherarityoftrisdidolcini	Secret
+whatisthesourceoftrisdidolcini	Star Lucky Block
+whatrarityistrisdidolcini	Secret
+wherecanigettrisdidolcini	Star Lucky Block
+wheredoyougettrisdidolcini	Star Lucky Block
+whereistrisdidolciniobtainedfrom	Star Lucky Block
+whichrarityistrisdidolcini	Secret
+costofdinogingerino	1.7B
+howdoyouobtaindinogingerino	Star Lucky Block
+howmuchdoesdinogingerinocost	1.7B
+howmuchdoesdinogingerinogeneratepersecond	12M
+howmuchdoesdinogingerinomakepersecond	12M
+howmuchisdinogingerino	1.7B
+howmuchmoneydoesdinogingerinomake	12M
+dinogingerinocost	1.7B
+dinogingerinogeneration	12M
+dinogingerinoincome	12M
+dinogingerinomoneypersecond	12M
+dinogingerinoobtainmentsource	Star Lucky Block
+dinogingerinoprice	1.7B
+priceofdinogingerino	1.7B
+rarityofdinogingerino	Secret
+raritydinogingerino	Secret
+tellmetherarityofdinogingerino	Secret
+whatisthebaseincomeofdinogingerino	12M
+whatisthecostofdinogingerino	1.7B
+whatistheincomeofdinogingerino	12M
+whatisthepriceofdinogingerino	1.7B
+whatistherarityofdinogingerino	Secret
+whatisthesourceofdinogingerino	Star Lucky Block
+whatrarityisdinogingerino	Secret
+wherecanigetdinogingerino	Star Lucky Block
+wheredoyougetdinogingerino	Star Lucky Block
+whereisdinogingerinoobtainedfrom	Star Lucky Block
+whichrarityisdinogingerino	Secret
+howdoyouobtainelfinthebox	Star Lucky Block
+howmuchdoeselfintheboxgeneratepersecond	24M
+howmuchdoeselfintheboxmakepersecond	24M
+howmuchmoneydoeselfintheboxmake	24M
+elfintheboxgeneration	24M
+elfintheboxincome	24M
+elfintheboxmoneypersecond	24M
+elfintheboxobtainmentsource	Star Lucky Block
+rarityofelfinthebox	Secret
+rarityelfinthebox	Secret
+tellmetherarityofelfinthebox	Secret
+whatisthebaseincomeofelfinthebox	24M
+whatistheincomeofelfinthebox	24M
+whatistherarityofelfinthebox	Secret
+whatisthesourceofelfinthebox	Star Lucky Block
+whatrarityiselfinthebox	Secret
+wherecanigetelfinthebox	Star Lucky Block
+wheredoyougetelfinthebox	Star Lucky Block
+whereiselfintheboxobtainedfrom	Star Lucky Block
+whichrarityiselfinthebox	Secret
+costofglobatron	9B
+howdoyouobtainglobatron	Star Lucky Block
+howmuchdoesglobatroncost	9B
+howmuchdoesglobatrongeneratepersecond	47M
+howmuchdoesglobatronmakepersecond	47M
+howmuchisglobatron	9B
+howmuchmoneydoesglobatronmake	47M
+globatroncost	9B
+globatrongeneration	47M
+globatronincome	47M
+globatronmoneypersecond	47M
+globatronobtainmentsource	Star Lucky Block
+globatronprice	9B
+priceofglobatron	9B
+rarityofglobatron	Secret
+rarityglobatron	Secret
+tellmetherarityofglobatron	Secret
+whatisthebaseincomeofglobatron	47M
+whatisthecostofglobatron	9B
+whatistheincomeofglobatron	47M
+whatisthepriceofglobatron	9B
+whatistherarityofglobatron	Secret
+whatisthesourceofglobatron	Star Lucky Block
+whatrarityisglobatron	Secret
+wherecanigetglobatron	Star Lucky Block
+wheredoyougetglobatron	Star Lucky Block
+whereisglobatronobtainedfrom	Star Lucky Block
+whichrarityisglobatron	Secret
+howdoyouobtainrudofrigo	Star Lucky Block
+howmuchdoesrudofrigogeneratepersecond	120M
+howmuchdoesrudofrigomakepersecond	120M
+howmuchmoneydoesrudofrigomake	120M
+rudofrigogeneration	120M
+rudofrigoincome	120M
+rudofrigomoneypersecond	120M
+rudofrigoobtainmentsource	Star Lucky Block
+rarityofrudofrigo	Secret
+rarityrudofrigo	Secret
+tellmetherarityofrudofrigo	Secret
+whatisthebaseincomeofrudofrigo	120M
+whatistheincomeofrudofrigo	120M
+whatistherarityofrudofrigo	Secret
+whatisthesourceofrudofrigo	Star Lucky Block
+whatrarityisrudofrigo	Secret
+wherecanigetrudofrigo	Star Lucky Block
+wheredoyougetrudofrigo	Star Lucky Block
+whereisrudofrigoobtainedfrom	Star Lucky Block
+whichrarityisrudofrigo	Secret
+howdoyouobtaindragonfrostini	Star Lucky Block
+howmuchdoesdragonfrostinigeneratepersecond	400M
+howmuchdoesdragonfrostinimakepersecond	400M
+howmuchmoneydoesdragonfrostinimake	400M
+dragonfrostinigeneration	400M
+dragonfrostiniincome	400M
+dragonfrostinimoneypersecond	400M
+dragonfrostiniobtainmentsource	Star Lucky Block
+rarityofdragonfrostini	Secret
+raritydragonfrostini	Secret
+tellmetherarityofdragonfrostini	Secret
+whatisthebaseincomeofdragonfrostini	400M
+whatistheincomeofdragonfrostini	400M
+whatistherarityofdragonfrostini	Secret
+whatisthesourceofdragonfrostini	Star Lucky Block
+whatrarityisdragonfrostini	Secret
+wherecanigetdragonfrostini	Star Lucky Block
+wheredoyougetdragonfrostini	Star Lucky Block
+whereisdragonfrostiniobtainedfrom	Star Lucky Block
+whichrarityisdragonfrostini	Secret
+howdoyouobtainfestivora	Lucky Catch Event
+howmuchdoesfestivorageneratepersecond	215M
+howmuchdoesfestivoramakepersecond	215M
+howmuchmoneydoesfestivoramake	215M
+festivorageneration	215M
+festivoraincome	215M
+festivoramoneypersecond	215M
+festivoraobtainmentsource	Lucky Catch Event
+rarityoffestivora	Secret
+rarityfestivora	Secret
+tellmetherarityoffestivora	Secret
+whatisthebaseincomeoffestivora	215M
+whatistheincomeoffestivora	215M
+whatistherarityoffestivora	Secret
+whatisthesourceoffestivora	Lucky Catch Event
+whatrarityisfestivora	Secret
+wherecanigetfestivora	Lucky Catch Event
+wheredoyougetfestivora	Lucky Catch Event
+whereisfestivoraobtainedfrom	Lucky Catch Event
+whichrarityisfestivora	Secret
+howdoyouobtainjollettitualetti	Christmas Part 3
+howmuchdoesjollettitualettigeneratepersecond	127.5M
+howmuchdoesjollettitualettimakepersecond	127.5M
+howmuchmoneydoesjollettitualettimake	127.5M
+jollettitualettigeneration	127.5M
+jollettitualettiincome	127.5M
+jollettitualettimoneypersecond	127.5M
+jollettitualettiobtainmentsource	Christmas Part 3
+rarityofjollettitualetti	Secret
+rarityjollettitualetti	Secret
+tellmetherarityofjollettitualetti	Secret
+whatisthebaseincomeofjollettitualetti	127.5M
+whatistheincomeofjollettitualetti	127.5M
+whatistherarityofjollettitualetti	Secret
+whatisthesourceofjollettitualetti	Christmas Part 3
+whatrarityisjollettitualetti	Secret
+wherecanigetjollettitualetti	Christmas Part 3
+wheredoyougetjollettitualetti	Christmas Part 3
+whereisjollettitualettiobtainedfrom	Christmas Part 3
+whichrarityisjollettitualetti	Secret
+howdoyouobtainrenitocabinito	Lucky Catch Event
+howmuchdoesrenitocabinitogeneratepersecond	52.5M
+howmuchdoesrenitocabinitomakepersecond	52.5M
+howmuchmoneydoesrenitocabinitomake	52.5M
+renitocabinitogeneration	52.5M
+renitocabinitoincome	52.5M
+renitocabinitomoneypersecond	52.5M
+renitocabinitoobtainmentsource	Lucky Catch Event
+rarityofrenitocabinito	Secret
+rarityrenitocabinito	Secret
+tellmetherarityofrenitocabinito	Secret
+whatisthebaseincomeofrenitocabinito	52.5M
+whatistheincomeofrenitocabinito	52.5M
+whatistherarityofrenitocabinito	Secret
+whatisthesourceofrenitocabinito	Lucky Catch Event
+whatrarityisrenitocabinito	Secret
+wherecanigetrenitocabinito	Lucky Catch Event
+wheredoyougetrenitocabinito	Lucky Catch Event
+whereisrenitocabinitoobtainedfrom	Lucky Catch Event
+whichrarityisrenitocabinito	Secret
+howdoyouobtainsantajockey	Lucky Catch Event
+howmuchdoessantajockeygeneratepersecond	17.25M
+howmuchdoessantajockeymakepersecond	17.25M
+howmuchmoneydoessantajockeymake	17.25M
+santajockeygeneration	17.25M
+santajockeyincome	17.25M
+santajockeymoneypersecond	17.25M
+santajockeyobtainmentsource	Lucky Catch Event
+rarityofsantajockey	Secret
+raritysantajockey	Secret
+tellmetherarityofsantajockey	Secret
+whatisthebaseincomeofsantajockey	17.25M
+whatistheincomeofsantajockey	17.25M
+whatistherarityofsantajockey	Secret
+whatisthesourceofsantajockey	Lucky Catch Event
+whatrarityissantajockey	Secret
+wherecanigetsantajockey	Lucky Catch Event
+wheredoyougetsantajockey	Lucky Catch Event
+whereissantajockeyobtainedfrom	Lucky Catch Event
+whichrarityissantajockey	Secret
+howdoyouobtainrockandkevin	Christmas Part 3
+howmuchdoesrockandkevingeneratepersecond	3.6M
+howmuchdoesrockandkevinmakepersecond	3.6M
+howmuchmoneydoesrockandkevinmake	3.6M
+rockandkevingeneration	3.6M
+rockandkevinincome	3.6M
+rockandkevinmoneypersecond	3.6M
+rockandkevinobtainmentsource	Christmas Part 3
+rarityofrockandkevin	Secret
+rarityrockandkevin	Secret
+tellmetherarityofrockandkevin	Secret
+whatisthebaseincomeofrockandkevin	3.6M
+whatistheincomeofrockandkevin	3.6M
+whatistherarityofrockandkevin	Secret
+whatisthesourceofrockandkevin	Christmas Part 3
+whatrarityisrockandkevin	Secret
+wherecanigetrockandkevin	Christmas Part 3
+wheredoyougetrockandkevin	Christmas Part 3
+whereisrockandkevinobtainedfrom	Christmas Part 3
+whichrarityisrockandkevin	Secret
+howdoyouobtainsnowfantoelefanto	Christmas Part 3
+howmuchdoessnowfantoelefantogeneratepersecond	3.2M
+howmuchdoessnowfantoelefantomakepersecond	3.2M
+howmuchmoneydoessnowfantoelefantomake	3.2M
+snowfantoelefantogeneration	3.2M
+snowfantoelefantoincome	3.2M
+snowfantoelefantomoneypersecond	3.2M
+snowfantoelefantoobtainmentsource	Christmas Part 3
+rarityofsnowfantoelefanto	Secret
+raritysnowfantoelefanto	Secret
+tellmetherarityofsnowfantoelefanto	Secret
+whatisthebaseincomeofsnowfantoelefanto	3.2M
+whatistheincomeofsnowfantoelefanto	3.2M
+whatistherarityofsnowfantoelefanto	Secret
+whatisthesourceofsnowfantoelefanto	Christmas Part 3
+whatrarityissnowfantoelefanto	Secret
+wherecanigetsnowfantoelefanto	Christmas Part 3
+wheredoyougetsnowfantoelefanto	Christmas Part 3
+whereissnowfantoelefantoobtainedfrom	Christmas Part 3
+whichrarityissnowfantoelefanto	Secret
+howdoyouobtainjackandkaren	Christmas Part 3
+howmuchdoesjackandkarengeneratepersecond	2.4M
+howmuchdoesjackandkarenmakepersecond	2.4M
+howmuchmoneydoesjackandkarenmake	2.4M
+jackandkarengeneration	2.4M
+jackandkarenincome	2.4M
+jackandkarenmoneypersecond	2.4M
+jackandkarenobtainmentsource	Christmas Part 3
+rarityofjackandkaren	Secret
+rarityjackandkaren	Secret
+tellmetherarityofjackandkaren	Secret
+whatisthebaseincomeofjackandkaren	2.4M
+whatistheincomeofjackandkaren	2.4M
+whatistherarityofjackandkaren	Secret
+whatisthesourceofjackandkaren	Christmas Part 3
+whatrarityisjackandkaren	Secret
+wherecanigetjackandkaren	Christmas Part 3
+wheredoyougetjackandkaren	Christmas Part 3
+whereisjackandkarenobtainedfrom	Christmas Part 3
+whichrarityisjackandkaren	Secret
 ]==], ext = [==[10b	10B
 10billiontrait	10B
 10billiontraitdate	JUNE2025
@@ -52773,5 +53321,111 @@ zombietraitreleasedate	JUNE2025
 zombietraitreleasemonth	JUNE
 zombietraitreleaseyear	2025
 zombietraityear	2025
-]==] }
+costofkrampus	450B
+howmuchdoeskrampuscost	450B
+howmuchiskrampus	450B
+krampuscost	450B
+krampusprice	450B
+priceofkrampus	450B
+whatisthecostofkrampus	450B
+whatisthepriceofkrampus	450B
+howdoyouobtaintorrtuginnifestivini	Christmas Fuse
+howmuchdoestorrtuginnifestivinigeneratepersecond	1.4M
+howmuchdoestorrtuginnifestivinimakepersecond	1.4M
+howmuchmoneydoestorrtuginnifestivinimake	1.4M
+torrtuginnifestivinigeneration	1.4M
+torrtuginnifestiviniincome	1.4M
+torrtuginnifestivinimoneypersecond	1.4M
+torrtuginnifestiviniobtainmentsource	Christmas Fuse
+rarityoftorrtuginnifestivini	Secret
+raritytorrtuginnifestivini	Secret
+tellmetherarityoftorrtuginnifestivini	Secret
+whatisthebaseincomeoftorrtuginnifestivini	1.4M
+whatistheincomeoftorrtuginnifestivini	1.4M
+whatistherarityoftorrtuginnifestivini	Secret
+whatisthesourceoftorrtuginnifestivini	Christmas Fuse
+whatrarityistorrtuginnifestivini	Secret
+wherecanigettorrtuginnifestivini	Christmas Fuse
+wheredoyougettorrtuginnifestivini	Christmas Fuse
+whereistorrtuginnifestiviniobtainedfrom	Christmas Fuse
+whichrarityistorrtuginnifestivini	Secret
+costofelfinthebox	2.8B
+howmuchdoeselfintheboxcost	2.8B
+howmuchiselfinthebox	2.8B
+elfintheboxcost	2.8B
+elfintheboxprice	2.8B
+priceofelfinthebox	2.8B
+whatisthecostofelfinthebox	2.8B
+whatisthepriceofelfinthebox	2.8B
+costofrudofrigo	48.5B
+howmuchdoesrudofrigocost	48.5B
+howmuchisrudofrigo	48.5B
+rudofrigocost	48.5B
+rudofrigoprice	48.5B
+priceofrudofrigo	48.5B
+whatisthecostofrudofrigo	48.5B
+whatisthepriceofrudofrigo	48.5B
+costoffestivora	215B
+howmuchdoesfestivoracost	215B
+howmuchisfestivora	215B
+festivoracost	215B
+festivoraprice	215B
+priceoffestivora	215B
+whatisthecostoffestivora	215B
+whatisthepriceoffestivora	215B
+]==], rank = [==[Admin Abuse	4th Bros;Secret;x;3.75e+06;8e+08	Mi Gatito;Secret;x;3.25e+06;7.25e+08	GOAT;Secret;x;950000;2.375e+08	Boatito Auratito;Secret;x;525000;1.15e+08	La Cucaracha;Secret;x;475000;1.1e+08	Chachechi;Secret;x;400000;8.5e+07	Dul Dul Dul;Secret;x;375000;1.5e+08	Sammyni Spyderini;Secret;x;330000;8.5e+07	Karkerkar Kurkur;Secret;x;325000;8e+07	Brasilini Berimbini;Brainrot God;x;285000;5.5e+07	Urubini Flamenguini;Brainrot God;x;150000;3e+07	Unclito Samito;Brainrot God;x;75000;2e+07	Espresso Signora;Brainrot God;x;70000;2.5e+07	Matteo;Brainrot God;x;50000;1e+07	Gattatino Nyanino;Brainrot God;x;35000;7.5e+06
+Advent Calendar	25;Secret;x;2.5e+06;6e+08	Bunnyman;Secret;x;1.5e+06;5e+08	Please my Present;Secret;x;1.3e+06;3.5e+08
+Backrooms Event	Rubrikiko;Secret;x;7e+07;2e+10	Abyssaloco;Secret;x;3.333e+07;4.33e+09	Flipa Sandala;Secret;x;6e+06;1.1e+09	Glaciator;Secret;x;2.3e+06;5.8e+08	Robo Grafito;Brainrot God;x;317500;7.6e+07	Lumaca Malefica;Brainrot God;x;265000;4.65e+07
+Bee Block	Orchidox;Secret;x;2.15e+08;2.15e+11	Pop Pop Petalini;Secret;x;6.25e+07;1.525e+10	Motorino Bumbino;Secret;x;1.65e+07;2.25e+09	Syrup Samurai;Secret;x;6.7e+06;1.18e+09	Rosatops Triceratino;Secret;x;3.1e+06;7.15e+08	Honey Honey Narwhal;Secret;x;950000;2.375e+08	Beavo Potto;Brainrot God;x;315000;7.5e+07
+Bee Merchant	Bumbatron;Secret;x;1.725e+08;1.4e+11	S'more Serat;Secret;x;8.5e+07;2.55e+10	Queen Bee;Secret;x;6.5e+07;1.55e+10	Honey Honey Bear;Secret;x;3.2e+07;4e+09	Conetto Morsetto;Secret;x;1e+07;1.5e+09
+Brainrot Trader	Fragrama and Chocrama;Secret;x;1e+08;4e+10	Los Spaghettis;Secret;x;7e+07;2e+10	Los Puggies;Secret;x;4e+07;7e+09	Orcaledon;Secret;x;4e+07;7e+09	Los Planitos;Secret;x;1.85e+07;2.75e+09	Swag Soda;Secret;x;1.3e+07;1.8e+09	Pirulitoita Bicicleteira;Secret;x;2.5e+06;6e+08	Cuadramat and Pakrahmatmamat;Secret;x;1.4e+06;4e+08	Belula Beluga;Brainrot God;x;290000;6e+07	Noo La Polizia;Brainrot God;x;280000;6.7e+07	Money Money Man;Brainrot God;x;65000;1.75e+07	Centrucci Nuclucci;Mythic;x;15500;4.8e+06	Stoppo Luminino;Mythic;x;8000;3e+06	Clickerino Crabo;Legendary;x;1000;250000	Doi Doi Do;Epic;x;260;41000	Mangolini Parrocini;Epic;x;235;38500	Cupcake Koala;Rare;x;60;8000
+Bros Machine	Scary Bros;Secret;o;2.3e+08;2.3e+11	Cabin Bros;Secret;o;2.05e+08;2.05e+11	Sammyni Bros;Secret;o;1.775e+08;1.55e+11	Machine Bros;Secret;o;1.45e+08;6.5e+10	Ball Bros;Secret;o;1.25e+08;5e+10	Scorpi Bros;Secret;o;1.1e+08;4.5e+10	Tic Bros;Secret;o;9.4e+07;3.3e+10	Nacho Bros;Secret;o;8.25e+07;2.525e+10	Tang Bros;Secret;o;6.4e+07;1.54e+10	Spinny Bros;Secret;o;6.15e+07;1.51e+10	Noobini Bros;Secret;o;1.1e+07;1.6e+09	Timmy Bros;Secret;o;7.25e+06;1.23e+09
+Cave Ritual	Guest 666;Secret;x;6.667e+07;1.567e+10	John Doe;Secret;x;7.5e+06;1.25e+09	1x1x1x1;Secret;x;1.11e+06;2.5556e+08
+Christmas Event	Donkeyturbo Express;Secret;x;7.5e+06;1.25e+09	Noo my Present;Secret;x;6e+06;1.1e+09	Naughty Naughty;Secret;x;3e+06;7e+08	List List List Sahur;Secret;x;2e+06;5.5e+08	Santteo;Secret;x;800000;2.1e+08	Reindeer Tralala;Secret;x;600000;1.6e+08	Cocoa Assassino;Brainrot God;x;291000;6.1e+07
+Christmas Fuse	Krampus;Secret;o;4.5e+08;4.5e+11	Jolly Moby;Secret;o;1.95e+08;0	X-Mas Spirit;Secret;o;7.6e+07;0	Tang Tang Krampulang;Secret;o;3.15e+07;3.8e+09	Torrtuginni Festivini;Secret;o;1.4e+06;0	Nutcracker;Brainrot God;o;324750;0	Frognog;Brainrot God;o;292500;0	Santa Corni;Brainrot God;o;207500;0
+Christmas Part 3	Jolletti Tualetti;Secret;o;1.275e+08;0	Rock and Kevin;Secret;o;3.6e+06;0	Snowfanto Elefanto;Secret;o;3.2e+06;0	Jack and Karen;Secret;o;2.4e+06;0
+Cupid's Machine	Love Love Bear;Secret;x;2.25e+08;2.25e+11	Lovin Rose;Secret;x;3.25e+07;4.25e+09	Cupid Cupid Sahur;Secret;x;3.1e+06;7.15e+08
+Cyber Craft	Digi Narwhal;Secret;x;2e+08;2e+11	Kalika Bros;Secret;x;1.9e+08;1.85e+11	Duggy Bros;Secret;x;9e+07;3e+10	Los Chillis;Secret;x;7.5e+07;2.25e+10	Los Hackers;Secret;x;7.5e+07;2.25e+10	Pretzo Robo;Secret;x;5.25e+07;1.1e+10	Money Money Bros;Secret;x;4.7e+07;9e+09	Orbi Mochi;Secret;x;4.6e+07;8.5e+09	Gym Bros;Secret;x;4.25e+07;7.5e+09	Camera Ramena;Secret;x;1.7e+07;2.3e+09	Futbolini Skatini;Secret;x;1.1e+07;1.6e+09	Buho de Volto;Secret;x;2.75e+06;6.5e+08	Trenotubo Axolotrico 9000;Brainrot God;x;255000;4.55e+07	Squalanana;Brainrot God;x;250000;4.5e+07	Orcalita Orcala;Brainrot God;x;240000;4.5e+07	Bee Loco;Mythic;x;13500;4.5e+06	Los Noobinis;Mythic;x;12500;4.35e+06	Electro Quacko;Legendary;x;1850;345000	Bandito Axolito;Legendary;x;1230;290000
+DLC Code	Arca Bros;Secret;x;2.5e+08;2.5e+11	Arcadragon;Secret;x;2.15e+08;2.15e+11	Pancake and Syrup;Secret;x;1.25e+08;5e+10	Boppin Bunny;Secret;x;8e+07;2.5e+10	Cobra Gelato;Secret;x;7.75e+07;2.35e+10	Festive 67;Secret;x;6.7e+07;1.6e+10	Rico Dinero;Secret;x;4.25e+07;7.5e+09	Globa Steppa;Secret;x;2.75e+07;3e+09	Slushi Huski;Brainrot God;x;322500;7.8e+07	Tenini Ballini;Brainrot God;x;320000;7.7e+07	Lazy Ducky;Brainrot God;x;255000;4.55e+07	Pineaplino;Brainrot God;x;200000;3.5e+07
+DLC Codes	Polaroidini;Secret;x;3e+08;3e+11	Kitsune;Secret;o;2.4e+08;2.4e+11	Papafrito;Secret;o;1.05e+08;4.25e+10	Grabatron;Secret;x;6.25e+07;1.525e+10	Puffin Muffin;Brainrot God;o;324500;7.85e+07
+Dig Event	Spooketti Tualetti;Secret;x;1.075e+08;4.35e+10	Spooky Spooky Sahur;Secret;x;6.25e+07;1.525e+10	Pum Pum Pum;Secret;x;3.1e+07;3.75e+09	Fang Fang Draculang;Secret;x;2.45e+07;2.9e+09	Money Money Cat;Secret;x;1.45e+07;1.95e+09	Skooter Skelly;Secret;x;2.6e+06;6.25e+08	Skul Skuli Skuli;Brainrot God;x;300000;6.9e+07
+Divine Fuse	Griffin;Secret;x;4e+08;4e+11	Bunny and Eggy;Secret;x;1.7e+08;1.35e+11	Los Cupids;Secret;x;3e+07;3.5e+09	Cigno Fulgoro;Secret;x;2e+07;3e+09	Serafinna Medusella;Secret;x;5.5e+06;1e+09	Paradiso Axolottino;Secret;x;900000;2.35e+08	Dumborino Miracello;Brainrot God;x;315000;7.5e+07	Astrolero Cervalero;Brainrot God;x;280000;4.8e+07	Divino Platypio;Brainrot God;x;160000;3.2e+07	Berenjello Angello;Mythic;x;18000;5.5e+06	Harpuccino;Mythic;x;14000;4.65e+06	Seraphino Gruyero;Legendary;x;1900;347500	Buho del Cielo;Legendary;x;1350;325000	Gato Celesto;Epic;x;250;40000	Pengolino Nuvoletto;Rare;x;72;9600	Holy Arepa;Common;x;14;1750
+Dul Dul Ritual	Noo my Examen;Secret;x;3.25e+07;4.25e+09	Yess my Examen;Secret;x;575000;1.3e+08
+Easter Event	Noo my Eggs;Secret;x;7e+06;1.2e+09	Bunny Bunny Bunny Sahur;Secret;x;2.25e+06;5.75e+08	Buntteo;Secret;x;850000;2.25e+08
+Eid Event	Foxini Lanternini;Secret;x;1.15e+08;4.75e+10	Eid Eid Eid Sahur;Secret;x;3.5e+06;7.5e+08
+Extinct Event	La Extinct Grande;Secret;x;2.35e+07;3.25e+09	Extinct Matteo;Secret;x;625000;1.625e+08	Extinct Tralalero;Secret;x;450000;1.25e+08	Extinct Ballerina;Brainrot God;x;125000;2.35e+07
+First Craft Machine	Signore Carapace;Secret;x;2.75e+08;2.75e+11	Elefanto Frigo;Secret;x;1.85e+08;1.75e+11	Antonio;Secret;x;1.5e+08;7.5e+10	Tirilikalika Tirilikalako;Secret;x;8.25e+07;2.525e+10	Gorillo Subwoofero;Secret;x;6.8e+07;1.75e+10	Dug dug dug;Secret;x;3.5e+07;5e+09	Fragola La La La;Secret;x;3.25e+07;4.25e+09	Los Tacoritas;Secret;x;3.2e+07;4e+09	Los Primos;Secret;x;3.1e+07;3.75e+09	Tralaledon;Secret;x;2.75e+07;3e+09	Los Bros;Secret;x;2.4e+07;2.6e+09	Celularcini Viciosini;Secret;x;2.25e+07;2.75e+09	Las Sis;Secret;x;1.75e+07;2.5e+09	La Sahur Combinasion;Secret;x;2e+06;5.5e+08	Karker Sahur;Secret;x;725000;1.85e+08	La Karkerkar Combinasion;Secret;x;600000;1.6e+08	Trenostruzzo Turbo 4000;Secret;x;335000;9e+07	Piccionetta Macchina;Brainrot God;x;270000;4.7e+07	Las Capuchinas;Brainrot God;x;185000;3.25e+07	Rhino Helicopterino;Mythic;x;11000;4.1e+06	Brutto Gialutto;Mythic;x;3000;600000	Sigma Girl;Legendary;x;1800;340000	Caramello Filtrello;Legendary;x;1050;255000	Malame Amarele;Epic;x;140;23500
+First Fuse Machine	La Supreme Combinasion;Secret;x;2e+08;2e+11	Los Hotspotsitos;Secret;x;2e+07;3e+09	Los Sweethearts;Secret;x;1.65e+07;2.25e+09	Los Combinasionas;Secret;x;1.5e+07;2e+09	Agarrini la Palini;Secret;x;425000;8e+07	Los Orcalitos;Brainrot God;x;235000;4.5e+07	Brr es Teh Patipum;Brainrot God;x;225000;4e+07	Los Tungtungtungcitos;Brainrot God;x;210000;3.75e+07	Tukanno Bananno;Brainrot God;x;100000;2.25e+07	Ganganzelli Trulala;Mythic;x;9000;3.75e+06	Tob Tobi Tobi;Mythic;x;8500;3.25e+06	Avocadorilla;Mythic;x;7000;2e+06	Cocosini Mama;Legendary;x;1200;285000
+Fishing Event	Fishino Clownino;Secret;x;1.2e+08;4.85e+10	Granchiello Spiritell;Brainrot God;x;260000;4.6e+07	Puffaball;Legendary;x;1500;330000
+Halloween Event	Pot Pumpkin;Secret;x;3e+06;7e+08	La Vacca Jacko Linterino;Secret;x;850000;2.25e+08	Frankentteo;Secret;x;700000;1.75e+08	Zombie Tralala;Secret;x;500000;1e+08	Skull Skull Skull;Brainrot God;x;290000;6e+07	Vampira Cappucina;Brainrot God;x;125000;2.45e+07
+Haunted Fuse	Phoenix;Secret;x;4.25e+08;4.25e+11	Plant Bros;Secret;x;3.5e+08;3.5e+11	Medusini and Demonini;Secret;x;1.8e+08;1.65e+11	Sammyni Spookyni;Secret;x;9.75e+07;3.75e+10	Oni Oni Panda;Secret;x;2.7e+07;2.8e+09	Fangaro Lupino;Secret;x;7.25e+06;1.23e+09	Los Treaters;Secret;x;1.2e+06;2.755e+08	Mortaruga;Brainrot God;x;324000;7.85e+07	Mummelo Bandello;Brainrot God;x;285000;5.5e+07	Vampi Ribbitini;Brainrot God;x;185000;3.25e+07	Frostino Vampiro;Mythic;x;17500;5.25e+06	Magi Ribbitini;Mythic;x;11500;4.2e+06	Buho de Fuego;Legendary;x;1850;345000	Quackula;Legendary;x;1270;310000	Mummio Rappitto;Epic;x;325;47500	Penguino Pumpkino;Epic;x;235;38500	Pinealotto Fruttarino;Rare;x;75;9750	Tartaragno;Common;x;13;1500
+Headless Merchant	Puppetmaster;Secret;x;1.775e+08;1.55e+11	Scorpi Inferni;Secret;x;8.5e+07;2.55e+10	Jacko Jakat;Secret;x;4.1e+07;7.25e+09	Spooky Kart;Secret;x;1.3e+07;1.8e+09
+Indonesia Event	Krupuk Pagi Pagi;Brainrot God;x;290000;6e+07	Bambu Bambu Sahur;Brainrot God;x;275000;4.75e+07
+Job Ritual	Noo my Resume;Secret;o;3.25e+07;4.25e+09	Yess my Resume;Secret;o;2.1e+06;5.6e+08
+Jump for Eggs LTM	Draculino;Secret;x;2.5e+08;2.5e+11	Lionello Casarello;Secret;x;1.2e+08;4.85e+10	Lavamanta;Secret;x;8.25e+07;2.525e+10	Ranito Pepito;Secret;x;2.7e+07;2.8e+09	Qamar Camelamp;Secret;x;2.1e+07;2.6e+09	Marino Submarino;Secret;x;3.6e+06;7.75e+08	Rockarino Rockara;Secret;x;3e+06;7e+08	Rexino Ramino;Secret;x;2.6e+06;6.25e+08	Pin Pin Pengu;Secret;x;2.3e+06;5.8e+08	Capibaro Celestino;Secret;x;1.75e+06;5.25e+08	Ski Ski Skunki;Secret;x;1.6e+06;5.1e+08
+Limited Quantity Craft	Capitano Americano;Secret;x;7.25e+07;2.1e+10	La Summer Grande;Secret;x;6e+07;1.5e+10	Caylusaurus;Secret;x;5.5e+07;1.25e+10	La Easter Grande;Secret;x;5.5e+07;1.25e+10	Steakini Fattini;Secret;x;5.5e+07;1.25e+10	La Anniversary Grande;Secret;x;5e+07;1e+10	Nacho Spyder;Secret;x;5e+07;1e+10	Tosto Dino;Secret;x;4.1e+07;7.25e+09	La Lucky Grande;Secret;x;4e+07;7e+09	La Romantic Grande;Secret;x;4e+07;7e+09	Swaggy Bros;Secret;x;4e+07;7e+09	La Taco Combinasion;Secret;x;3.5e+07;5e+09	Bufalino Boomberino;Secret;x;3.2e+07;4e+09	W or L;Secret;x;3e+07;3e+09	Chillin Chili;Secret;x;2.5e+07;2.5e+09	Chipso and Queso;Secret;x;2.5e+07;2.5e+09	La Spooky Grande;Secret;x;2.45e+07;2.9e+09	Tacorillo Crocodillo;Secret;x;1.25e+07;1.75e+09	Quesadillo Vampiro;Secret;x;3.5e+06;7.5e+08	Perrito Burrito;Secret;x;1e+06;2.5e+08
+Los Traders	Moby Bros;Secret;x;2.25e+08;2.25e+11	Los Secret Combinasionas;Secret;x;1.5e+08;7.5e+10	Los Admins;Secret;x;9.5e+07;3.5e+10	Rubiko and Kubiko;Secret;x;7.25e+07;2.1e+10	Examen Bros;Secret;x;7e+07;2e+10	Los Tictacs;Secret;x;6e+07;1.5e+10	Los Tangcitos;Secret;x;4.25e+07;7.5e+09	Los Cornis;Secret;x;3.1e+06;7.15e+08	Los Sigmas;Secret;x;2.3e+06;5.8e+08
+Lucky Catch Event	Festivora;Secret;o;2.15e+08;2.15e+11	Renito Cabinito;Secret;o;5.25e+07;0	Santa Jockey;Secret;o;1.725e+07;0
+New Year's Event	Tuff Toucan;Secret;x;2.6e+07;2.75e+09	Bunito Bunito Spinito;Secret;x;3e+06;7e+08	Rocco Disco;Secret;x;650000;1.5e+08	Tootini Shrimpini;Brainrot God;x;260000;4.6e+07
+OG Craft	Los Dragons;Secret;x;4.25e+08;4.25e+11	Cola Cat;Secret;x;1.85e+08;1.75e+11	Gold and Diamond;Secret;x;8.5e+07;2.55e+10	La Craft Machine;Secret;x;7.5e+07;2.25e+10	Panda Popanda;Secret;x;6.7e+07;1.6e+10	Chicli Chicla;Secret;x;4.75e+07;9.25e+09	Deputy Leopard;Secret;x;1.8e+07;2.6e+09	Zebrino Pianino;Secret;x;7.25e+06;1.23e+09	Pelican Pachetto;Secret;x;1.75e+06;5.25e+08	Hippo Jacuzzo;Brainrot God;x;282500;4.825e+07	Koala Parabala;Brainrot God;x;200000;3.5e+07
+OG Fuse	Hydra Dragon Cannelloni;Secret;x;3e+08;3e+11	Ketupat Bros;Secret;x;1.45e+08;6.5e+10	Popcuru and Fizzuru;Secret;x;1.15e+08;4.85e+10	Spinny Hammy;Secret;x;1.7e+07;2.3e+09	Bacuru and Egguru;Secret;x;1.35e+07;1.85e+09	Chill Puppy;Secret;x;4e+06;8.5e+08	Los Trios;Secret;x;700000;1.75e+08	Dolphini Jetskini;Brainrot God;x;294500;6.45e+07	Boba Panda;Brainrot God;x;270000;4.7e+07	Fizzy Soda;Mythic;x;17250;4.97e+06	Spongini Quackini;Mythic;x;13000;4.4e+06
+Pole Game	Rang Ring Bus;Secret;x;6e+06;1.1e+09	Pakrahmatmatina;Brainrot God;x;225000;4.05e+07
+RNG Machine	La Breakfast Combinasion;Secret;x;1.65e+08;1.3e+11	La Fuse Machine;Secret;x;9.5e+07;3.5e+10	Yetimatic;Secret;x;8.75e+07;2.75e+10	Candini Fluffini;Secret;x;7.25e+07;2.1e+10	Scorpino Coasterino;Secret;x;4.75e+07;9.25e+09	Puffino Builderino;Secret;x;3.1e+07;3.75e+09	Peschito Machito;Secret;x;1.9e+07;2.85e+09	Gattino Hydrantino;Secret;x;1.45e+07;1.95e+09	Pogo Pogo Penguin;Secret;x;1.25e+07;1.75e+09	Gelatina Volatina;Secret;x;2.4e+06;5.9e+08	Quackalena;Brainrot God;x;265000;4.65e+07	Tic Tic Ribbit;Mythic;x;18750;6.25e+06
+SAB's Anniversary Event	Jelly Moby;Secret;x;1.75e+08;1.5e+11	Sammyni Cakini;Secret;x;1.1e+08;4.5e+10	Flancito;Secret;x;3.75e+06;8e+08
+Sammy's Code	Frullato Framingo;Secret;x;2e+07;3e+09	Rocketini Frostini;Secret;x;3e+06;7e+08
+Santa's Fuse	Dragon Gingerini;Secret;x;3.5e+08;3.5e+11	Cooki and Milki;Secret;x;1.4e+08;6e+10	Los Candies;Secret;x;1.8e+07;2.6e+09	Chicleteira Noelteira;Secret;x;1.5e+07;2e+09	Ho Ho Ho Sahur;Secret;x;3.25e+06;7.25e+08	La Vacca Prese Presente;Secret;x;600000;1.6e+08	Ginger Cisterna;Brainrot God;x;293500;6.35e+07	Buho de Noelo;Brainrot God;x;267500;4.675e+07	Ginger Globo;Brainrot God;x;257500;4.575e+07	Yeti Claus;Brainrot God;x;257500;4.575e+07	Tree Tree Tree Sahur;Mythic;x;17000;4.95e+06	Jingle Jingle Sahur;Mythic;x;12250;4.3e+06	Sealo Regalo;Legendary;x;1820;342500	Chocco Bunny;Legendary;x;1400;327500	Penguin Tree;Epic;x;270;42000	Frogo Elfo;Rare;x;67;9250	Noobini Santanini;Common;x;11;1300
+Santa's Market	Ginger Gerat;Secret;x;7.5e+07;2.25e+10	Jolly Jolly Sahur;Secret;x;4.5e+07;8e+09	Money Money Reindeer;Secret;x;2.5e+07;2.5e+09	Los Jolly Combinasionas;Secret;x;2e+07;3e+09
+Skeleton Event	Skelly and Coffy;Secret;x;1.55e+08;1e+11	Chicken Zombie;Secret;x;5.5e+06;1e+09	Co Co Co Sahur;Secret;x;1.75e+06;5.25e+08
+Skull Lucky Block	Dragon Skeletonini;Secret;x;3.25e+08;3.25e+11	Flying Dutchman;Secret;x;9.25e+07;3.25e+10	Boo Boo Rocket;Secret;x;3.75e+07;6e+09	Bat-in-the-Box;Secret;x;2.25e+07;2.75e+09	Bananito Skelito;Secret;x;8.5e+06;1.4e+09	Zombie Bowl;Secret;x;4.5e+06;8.75e+08	Grim Cheese;Secret;x;1.6e+06;5.1e+08	Candi Corni;Brainrot God;x;321000;7.75e+07
+Soccer Board	Esok Goala;Secret;x;3.25e+07;4.25e+09	Var Var Var;Secret;x;5.5e+06;1e+09	Ref Ref Ref Sahur;Secret;x;2.75e+06;6.5e+08	Hippo Golazo;Secret;x;1.25e+06;3e+08
+Spain Event	Chicleteira Champeona;Secret;x;1.9e+07;2.85e+09	Toro Españolo;Secret;x;2.25e+06;5.75e+08
+Star Lucky Block	Dragon Frostini;Secret;o;4e+08;0	Rudo Frigo;Secret;o;1.2e+08;4.85e+10	Globatron;Secret;o;4.7e+07;9e+09	Elf-in-the-Box;Secret;o;2.4e+07;2.8e+09	Dino Gingerino;Secret;o;1.2e+07;1.7e+09	Tris di Dolcini;Secret;o;5.2e+06;0	Agarrini la Coalini;Secret;o;1.8e+06;0	Piggino Dolcino;Brainrot God;o;323000;0
+Summer Fuse	Dragon Aquanini;Secret;x;3.75e+08;3.75e+11	Venuspino;Secret;x;1.75e+08;1.5e+11	Coco and Mango;Secret;x;3.35e+07;4.5e+09	Los Fruits;Secret;x;2.3e+07;3e+09	Capitano Gullini;Secret;x;2.2e+07;2.7e+09	Ombrello Topolino;Secret;x;6.5e+06;1.15e+09	Bombardiro Vaccariro;Secret;x;1e+06;2.5e+08	Flippo Marino;Brainrot God;x;316000;7.55e+07	Lemonita Splashita;Brainrot God;x;280000;4.8e+07	Sundrilla Sundae;Brainrot God;x;180000;3.1e+07	Bucketoro;Mythic;x;18250;5.75e+06	Cocoteddy;Mythic;x;15000;4.75e+06	Pi Pi Watermelon;Legendary;x;1300;315000	Penguino Cocosino;Epic;x;300;45000	Ti Ti Ti Sahur;Epic;x;225;37500	Pipi Avocado;Rare;x;70;9500	Pipi Corni;Common;o;14;1750
+Summer Hour	Chicleteira Surfeiteira;Secret;x;1.6e+07;2.1e+09	Aquarino;Secret;x;4.25e+06;8.65e+08	Gelato Lumacho;Secret;x;1.4e+06;4e+08
+Taco Event	Tacorita Bicicleta;Secret;x;1.65e+07;2.25e+09	Nooo My Hotspot;Secret;x;1.5e+06;5e+08	Bombardini Tortinii;Brainrot God;x;225000;5e+07	Capi Taco;Brainrot God;x;155000;3.1e+07	Tipi Topi Taco;Brainrot God;x;75000;2e+07
+Taco Merchant	Sammyni Truckini;Secret;x;8.75e+07;2.75e+10	Nachorilla;Secret;x;4.75e+07;9.25e+09	Tacoturbo Tacorito;Secret;x;2.6e+07;2.75e+09	Burrito Bat;Secret;x;7e+06;1.2e+09
+The Piñata	Los Mariachis;Secret;x;3e+07;3e+09	Mariachi Corazoni;Secret;x;1.25e+07;1.75e+09	Corn Corn Corn Sahur;Brainrot God;x;250000;4.5e+07
+The Red Carpet	Strawberry Elephant;OG;o;7.5e+08;7.5e+11	Meowl;OG;o;6e+08;6.5e+11	John Pork;OG;o;5e+08;5e+11	Skibidi Toilet;OG;x;4.5e+08;4.5e+11	Dragon Cannelloni;Secret;o;2.5e+08;2.5e+11	Hydra Serpent;Secret;o;2.2e+08;2.2e+11	Cerberus;Secret;o;1.75e+08;1.5e+11	Capitano Moby;Secret;o;1.6e+08;1.25e+11	Cash or Card;Secret;o;1e+08;4e+10	Cangurato Gelato;Secret;o;7.75e+07;2.35e+10	Ventoliero Pavonero;Secret;o;6.5e+07;1.55e+10	Garama and Madundung;Secret;o;5e+07;1e+10	Lavadorito Spinito;Secret;o;4.5e+07;8e+09	Ketchuru and Musturu;Secret;o;4.25e+07;7.5e+09	Tictac Sahur;Secret;o;3.75e+07;6e+09	Ketupat Kepat;Secret;o;3.5e+07;5e+09	Tang Tang Keletang;Secret;o;3.35e+07;4.5e+09	Noodle Noodle Poodle;Secret;x;2.75e+07;3e+09	Balloon Baboon;Secret;o;2.35e+07;3.25e+09	Money Money Puggy;Secret;o;2.1e+07;2.6e+09	DJ Panda;Secret;o;1.75e+07;2.5e+09	Nuclearo Dinossauro;Secret;o;1.5e+07;2.5e+09	Bananito;Secret;o;1.5e+07;2e+09	La Grande Combinasion;Secret;o;1e+07;1e+09	Sir Mangus;Secret;o;7.5e+06;1.25e+09	Gub;Secret;o;5e+06;9e+08	Chicleteirina Bicicleteirina;Secret;o;4e+06;8.5e+08	Chicleteira Bicicleteira;Secret;o;3.5e+06;7.5e+08	Bling Luming;Secret;o;2.6e+06;6.25e+08	To to to Sahur;Secret;o;2.25e+06;5.75e+08	Berryno;Secret;o;1.5e+06;5e+08	Graipuss Medussi;Secret;o;1e+06;2.5e+08	Fishboard;Secret;o;825000;2.15e+08	Job Job Job Sahur;Secret;o;700000;1.75e+08	Las Tralaleritas;Secret;o;650000;1.5e+08	Los Tralaleritos;Secret;o;500000;1e+08	Appelini;Brainrot God;o;300000;6.9e+07	Aquanaut;Brainrot God;o;245000;4.55e+07	Cacasito Satalito;Brainrot God;o;240000;4.5e+07	Tractoro Dinosauro;Brainrot God;o;230000;4.25e+07	Piccione Macchina;Brainrot God;o;225000;4e+07	Pakrahmatmamat;Brainrot God;o;215000;3.75e+07	Ballerino Lololo;Brainrot God;o;200000;3.5e+07	Trippi Troppi Troppa Trippa;Brainrot God;o;175000;3e+07	Trenostruzzo Turbo 3000;Brainrot God;o;150000;2.5e+07	Tralalita Tralala;Brainrot God;o;100000;2e+07	Tralalero Tralala;Brainrot God;o;50000;1e+07	Girafa Celestre;Brainrot God;o;20000;7.5e+06	Cocofanto Elefanto;Brainrot God;o;19000;6.5e+06	Toiletto Focaccino;Mythic;o;16000;4.85e+06	Cachorrito Melonito;Mythic;o;13000;4.4e+06	Tracoducotulu Delapeladustuz;Mythic;o;12000;4.25e+06	Te Te Te Sahur;Mythic;o;9500;4e+06	Lerulerulerule;Mythic;o;8750;3.5e+06	Gorillo Watermelondrillo;Mythic;o;8000;3e+06	Cavallo Virtuoso;Mythic;o;7500;2.5e+06	Bombombini Gusini;Mythic;o;5000;1e+06	Bombardiro Crocodilo;Mythic;o;2500;500000	Orangutini Ananassini;Mythic;o;2100;400000	Frigo Camelo;Mythic;o;2000;350000	Sigma Boy;Legendary;o;1350;325000	Pandaccini Bananini;Legendary;o;1250;300000	Strawberrelli Flamingelli;Legendary;o;1150;275000	Pipi Potato;Legendary;o;1100;265000	Blueberrinni Octopusini;Legendary;o;1000;250000	Quivioli Ameleonni;Legendary;o;900;225000	Glorbo Fruttodrillo;Legendary;o;750;200000	Lionel Cactuseli;Legendary;o;650;175000	Chef Crabracadabra;Legendary;o;600;150000	Ballerina Cappuccina;Legendary;o;500;100000	Chimpanzini Bananini;Legendary;o;300;50000	Wombo Rollo;Epic;o;275;42500	Salamino Penguino;Epic;o;250;40000	Avocadini Guffo;Epic;o;225;35000	Burbaloni Loliloli;Legendary;o;200;35000	Brri Brri Bicus Dicus Bombicus;Epic;o;175;30000	Perochello Lemonchello;Epic;o;160;27500	Bananita Dolphinita;Epic;o;150;25000	Bambini Crostini;Epic;o;135;22500	Trulimero Trulicina;Epic;o;125;20000	Avocadini Antilopini;Epic;o;115;17500	Brr Brr Patapim;Epic;o;100;15000	Cappuccino Assassino;Epic;o;75;10000	Tric Trac Baraboom;Rare;o;65;9000	Cacto Hipopotamo;Rare;o;50;6500	Boneca Ambalabu;Rare;o;40;5000	Bandito Bobritto;Rare;o;35;4500	Gangster Footera;Rare;o;30;4000	Trippi Troppi;Rare;o;15;2000	Pipi Kiwi;Common;o;13;1500	Svinina Bombardino;Common;o;10;1250	Talpa Di Fero;Common;o;9;1000	Fluriflura;Common;o;7;750	Tim Cheese;Common;o;5;500	Lirilì Larilà;Common;o;3;250	Noobini Pizzanini;Common;o;1;25
+Trick Or Treat	Scarino Crowino;Secret;x;1.35e+08;5.75e+10	Noo my Candy;Secret;x;5e+06;9e+08
+Witch's Fuse	Headless Horseman;OG;x;6e+08;6e+11	Spooky and Pumpky;Secret;x;8e+07;2.5e+10	Eviledon;Secret;x;3.15e+07;3.85e+09	Mieteteira Bicicleteira;Secret;x;2e+07;3e+09	Los Mobilis;Secret;x;8.5e+06;1.4e+09	Vulturino Skeletono;Secret;x;500000;1.1e+08	Tentacolo Tecnico;Brainrot God;x;292500;6.25e+07	Frio Ninja;Brainrot God;x;265000;4.65e+07	Snailenzo;Brainrot God;x;250000;4.5e+07	Jacko Jack Jack;Brainrot God;x;150000;3e+07	Jacko Spaventosa;Mythic;x;16250;4.88e+06	Frogato Pirato;Epic;x;240;39000]==] }
 return { PRE = PRE, DB7 = DB7 }
